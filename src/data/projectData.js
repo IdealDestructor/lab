@@ -14,7 +14,7 @@ import imgDevtools from "../assets/img-projects/dev.idealx.top_.png";
 import imgChat from "../assets/img-projects/chat.idealx.top_.png";
 import imgWorkflow from "../assets/img-projects/flow.idealx.top_.png";
 import imgFeMaster from "../assets/img-projects/fe.idealx.top_.png";
-
+import img3dCamping from "../assets/img-projects/camp.idealx.top_.png";
 export const projects = [
   {
     titulo: "Multi Bot",
@@ -174,5 +174,15 @@ export const projects = [
     demo: "https://fe.idealx.top/",
     codigo: "https://fe.idealx.top/",
     categoria: "frontend",
-  }
+  },
+  {
+    titulo: "3D Camping",
+    descripcion:
+      "3D 露营地，提供3D露营地场景和体验。",
+    imagen: img3dCamping.src,
+    tecnologias: ["Three.js", "JavaScript", "Web"],
+    demo: "https://camp.idealx.top",
+    codigo: "https://camp.idealx.top",
+    categoria: "frontend",
+  },
 ];
