@@ -15,6 +15,7 @@ import imgChat from "../assets/img-projects/chat.idealx.top_.png";
 import imgWorkflow from "../assets/img-projects/flow.idealx.top_.png";
 import imgFeMaster from "../assets/img-projects/fe.idealx.top_.png";
 import img3dCamping from "../assets/img-projects/camp.idealx.top_.png";
+import top250movies from "../assets/img-projects/movie.idealx.top_.png";
 export const projects = [
   {
     titulo: "Multi Bot",
@@ -183,6 +184,16 @@ export const projects = [
     tecnologias: ["Three.js", "JavaScript", "Web"],
     demo: "https://camp.idealx.top",
     codigo: "https://camp.idealx.top",
+    categoria: "frontend",
+  },
+  {
+    titulo: "Top250 Movies",
+    descripcion:
+      "Movies, IDMB, Top250",
+    imagen: top250movies.src,
+    tecnologias: ["IDMB", "Movies", "Top250"],
+    demo: "https://movie.idealx.top",
+    codigo: "https://movie.idealx.top",
     categoria: "frontend",
   },
 ];
