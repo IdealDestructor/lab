@@ -16,6 +16,7 @@ import imgWorkflow from "../assets/img-projects/flow.idealx.top_.png";
 import imgFeMaster from "../assets/img-projects/fe.idealx.top_.png";
 import img3dCamping from "../assets/img-projects/camp.idealx.top_.png";
 import top250movies from "../assets/img-projects/movie.idealx.top_.png";
+import imgSaveToNotion from "../assets/img-projects/notion.idealx.top_.png";
 export const projects = [
   {
     titulo: "Multi Bot",
@@ -196,4 +197,14 @@ export const projects = [
     codigo: "https://movie.idealx.top",
     categoria: "frontend",
   },
+  {
+    titulo: "Save to Notion",
+    descripcion:
+      "Save to Notion,将网页内容保存到Notion。",
+    imagen: imgSaveToNotion.src,
+    tecnologias: ["Notion", "Web"],
+    demo: "https://notion.idealx.top",
+    codigo: "https://notion.idealx.top",
+    categoria: "frontend",
+  }
 ];
