@@ -187,16 +187,16 @@ export const projects = [
     codigo: "https://camp.idealx.top",
     categoria: "frontend",
   },
-  {
-    titulo: "Top250 Movies",
-    descripcion:
-      "Movies, IDMB, Top250",
-    imagen: top250movies.src,
-    tecnologias: ["IDMB", "Movies", "Top250"],
-    demo: "https://movie.idealx.top",
-    codigo: "https://movie.idealx.top",
-    categoria: "frontend",
-  },
+//   {
+//     titulo: "Top250 Movies",
+//     descripcion:
+//       "Movies, IDMB, Top250",
+//     imagen: top250movies.src,
+//     tecnologias: ["IDMB", "Movies", "Top250"],
+//     demo: "https://movie.idealx.top",
+//     codigo: "https://movie.idealx.top",
+//     categoria: "frontend",
+//   },
   {
     titulo: "Save to Notion",
     descripcion:
